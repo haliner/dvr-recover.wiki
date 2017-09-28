@@ -35,7 +35,7 @@ Install dvr-recover via Git
 
 ` git clone https://github.com/haliner/dvr-recover.git`
 
-## Setup dvr-recover`
+## Setup dvr-recover
 `cd dvr-recover/`
 
 ` python dvr-recover.py setup`
@@ -43,6 +43,28 @@ Install dvr-recover via Git
 `python dvr-recover.py setup input add ~/disk.img`
 
 `python dvr-recover.py setup export_dir ~/Videos`
+
+## Scan and Create Videos
+
+`python dvr-recover.py create`
+
+`python dvr-recover.py sort`
+
+`python dvr-recover.py show`
+
+`python dvr-recover.py export`
+
+## Copy videos to new location
+
+Recovered videos will be in
+
+`~/Videos`
+
+or
+
+`/home/user/Videos`
+
+
 
 
 
