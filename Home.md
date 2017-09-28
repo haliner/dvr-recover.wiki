@@ -16,6 +16,37 @@ Check which drives are connected
 
 `sudo fdisk -l`
 
+Make a drive copy
+
+` sudo dd if=/dev/sdb of=disk.img bs=10M`
+
+Install dvr-recover via Git
+
+` sudo apt-get install git`
+
+` git clone https://github.com/haliner/dvr-recover.git`
+
+`cd dvr-recover/`
+
+` python dvr-recover.py setup`
+
+`user@user-System-Product-Name:~/dvr-recover$ python dvr-recover.py setup`
+`input_file: /home/user/disk.img`
+`export_dir: /tmp/export`
+`blocksize: 2048`
+`min_chunk_size: 25600`
+`max_create_gap: 90000`
+`max_sort_gap: 90000`
+`user@user-System-Product-Name:~/dvr-recover$`
+
+
+
+
+
+
+
+
+
 
 
 
