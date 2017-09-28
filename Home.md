@@ -60,7 +60,7 @@ Install dvr-recover via Git
 
 Recovered videos will be in
 
-`~/Videos`
+`CD ~/Videos`
 
 or
 
