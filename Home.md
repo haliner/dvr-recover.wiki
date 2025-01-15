@@ -1,3 +1,5 @@
+Note: To copy a drive that is actively failing, GNU ddrescue works much better than dd.
+
 28 September 2017
 
 Had some problems getting dvr-recover to work with windows 10
